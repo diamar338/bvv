@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Taller JS - Estado de Cuentas</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<script>
+    let numeroCuenta;
+    let nombreCliente;
+    let saldo;
+    let totalAcreedores = 0;
+
+    do {
+        numeroCuenta = parseInt(prompt("Ingrese el número de cuenta (negativo para terminar):"));
+
+        if (numeroCuenta < 0) {
+            break; // Finaliza el programa
+        }
+
+        nombreCliente = prompt("Ingrese el nombre del cliente:");
+        saldo = parseFloat(prompt("Ingrese el saldo actual de la cuenta:"));
+
+        // Determinar estado usando switch con true
+        let estado = "";
+        switch (true) {
+            case (saldo > 0):
+                estado = "Acreedor";
+                break;
+            case (saldo < 0):
+                estado = "Deudor";
+                break;
+            case (saldo == 0):
+                estado = "Nulo";
+                break;
+        }
+
+        // Mostrar los datos y el estado de cada cuenta
+        document.write("<strong>Número de cuenta:</strong> " + numeroCuenta + "<br>");
+        document.write("<strong>Nombre del cliente:</strong> " + nombreCliente + "<br>");
+        document.write("<strong>Saldo:</strong> $" + saldo.toFixed(2) + "<br>");
+        document.write("<strong>Estado de la cuenta:</strong> " + estado + "<br><hr>");
+
+        // Acumulador si es acreedor
+        if (estado == "Acreedor" && saldo > 0) {
+            totalAcreedores = totalAcreedores + saldo;
+        }
+
+    } while (true);
+
+    // Mostrar total de saldos acreedores al final
+    document.write("<h3>Total de saldos acreedores: $" + totalAcreedores.toFixed(2) + "</h3>");
+</script>
+
+</body>
+</html>
