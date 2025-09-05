@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Taller JS</title>
+  <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+  <h1 id="titulo">TALLER JS</h1>
+  <div id="numero">2</div>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
