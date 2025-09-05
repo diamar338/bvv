@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validación de Claves</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<script>
+    let nombre = prompt("Ingrese su nombre:");
+    let correo = prompt("Ingrese su correo electrónico:");
+    let clave1 = prompt("Ingrese su clave:");
+    let clave2 = prompt("Repita su clave:");
+
+    if (clave1 == clave2) {
+        document.write("<h2>Bienvenido/a " + nombre + "</h2>");
+    } else {
+        document.write("<h2>CLAVES ERRADAS</h2>");
+    }
+</script>
+
+</body>
+</html>
